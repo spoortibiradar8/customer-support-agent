@@ -1,0 +1,11 @@
+streamlit>=1.46
+pypdf
+chromadb
+sentence-transformers
+pydantic>=2.0
+pandas
+altair>=5.0,<7
+fpdf2>=2.8.0
+pytest
+google-genai>=1.0.0
+python-dotenv>=1.0.0
